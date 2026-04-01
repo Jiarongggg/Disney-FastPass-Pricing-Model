@@ -1,0 +1,99 @@
+id,parkID,name,imgUrl,height,labels,land,valid
+353289,336894,"Animation Academy - Temporarily Unavailable",rides/353289,"Any Height","Character Experience, Discovery, Indoor, Interactive","Disney California Adventure Park, Hollywood Land",1
+353291,330339,"Astro Orbitor",rides/353291,"Any Height","Spinning, Interactive","Disneyland Park, Tomorrowland",1
+353293,330339,Autopia,rides/353293,"32in (81cm) or taller","Slow Rides, Loud, 1955 Original Ride, FASTPASS, Interactive, Rider Switch","Disneyland Park, Tomorrowland",1
+353295,330339,"Big Thunder Mountain Railroad",rides/353295,"40in (102cm) or taller","Small Drops, Thrill Rides, Dark, Loud, FASTPASS, Rider Switch","Disneyland Park, Frontierland",1
+353301,330339,"Buzz Lightyear Astro Blasters",rides/353301,"Any Height","Slow Rides, Spinning, Dark, Loud, FASTPASS, Indoor, Interactive","Disneyland Park, Tomorrowland",1
+353303,336894,"Incredicoaster - Temporarily Unavailable",rides/353303,"48in (122cm) or taller","Big Drops, Thrill Rides, Loud, FASTPASS, Rider Switch, Single Rider Line, What’s New","Disney California Adventure Park, Pixar Pier",1
+353305,330339,"Casey Jr. Circus Train",rides/353305,"Any Height","Slow Rides, 1955 Original Ride","Disneyland Park, Fantasyland",1
+353309,330339,"Chip 'n Dale Treehouse",rides/353309,"Any Height",Interactive,"Disneyland Park, Mickey's Toontown",1
+353311,330339,"Davy Crockett's Explorer Canoes",rides/353311,"Any Height","Water Rides, Interactive","Disneyland Park, Critter Country",1
+353313,330339,"Disneyland Monorail",rides/353313,"Any Height","Getting Around","Disneyland Park, Tomorrowland",1
+353315,330339,"Disneyland Railroad",rides/353315,"Any Height","Slow Rides, Dark, Loud, 1955 Original Ride, Getting Around","Disneyland Park, Multiple Locations",1
+353321,330339,"Donald's Boat",rides/353321,"Any Height","Discovery, Interactive","Disneyland Park, Mickey's Toontown",1
+353323,330339,"Dumbo the Flying Elephant",rides/353323,"Any Height","Slow Rides, Spinning, 1955 Original Ride, Interactive","Disneyland Park, Fantasyland",1
+353325,330339,"Walt Disney's Enchanted Tiki Room",rides/353325,"Any Height","Dark, Loud, Indoor, Stage Shows","Disneyland Park, Adventureland",1
+353327,330339,"Finding Nemo Submarine Voyage",rides/353327,"Any Height","Slow Rides, Water Rides, Dark, Loud","Disneyland Park, Tomorrowland",1
+353335,330339,"Frontierland Shootin' Exposition",rides/353335,"Any Height","Loud, Interactive","Disneyland Park, Frontierland",1
+353337,330339,"Gadget's Go Coaster",rides/353337,"35in (89cm) or taller","Small Drops, Thrill Rides, Rider Switch","Disneyland Park, Mickey's Toontown",1
+353339,336894,"Games of Pixar Pier - Temporarily Unavailable",rides/353339,"Any Height","Interactive, What’s New","Disney California Adventure Park, Pixar Pier",1
+353341,336894,"Golden Zephyr - Temporarily Unavailable",rides/353341,"Any Height",Spinning,"Disney California Adventure Park, Paradise Gardens Park",1
+353343,330339,"Goofy's Playhouse",rides/353343,"Any Height",,"Disneyland Park, Mickey's Toontown",1
+353345,336894,"Grizzly River Run - Temporarily Unavailable",rides/353345,"42in (107cm) or taller","Small Drops, Thrill Rides, Water Rides, Spinning, FASTPASS, Rider Switch, Single Rider Line","Disney California Adventure Park, Grizzly Peak",1
+353347,330339,"Haunted Mansion",rides/353347,"Any Height","Slow Rides, Dark, Loud, Scary, FASTPASS, Indoor","Disneyland Park, New Orleans Square",1
+353355,330339,"Indiana Jones™ Adventure",rides/353355,"46in (117cm) or taller","Small Drops, Thrill Rides, Dark, Loud, Scary, FASTPASS, Indoor, Rider Switch, Single Rider Line, Play Disney Parks","Disneyland Park, Adventureland",1
+353361,336894,"Jumpin' Jellyfish - Temporarily Unavailable",rides/353361,"40in (102cm) or taller","Small Drops, Rider Switch","Disney California Adventure Park, Paradise Gardens Park",1
+353363,330339,"Jungle Cruise",rides/353363,"Any Height","Slow Rides, Water Rides, Loud, 1955 Original Ride","Disneyland Park, Adventureland",1
+353365,330339,"King Arthur Carrousel",rides/353365,"Any Height","Slow Rides, Spinning, Loud, 1955 Original Ride","Disneyland Park, Fantasyland",1
+353367,336894,"Jessie's Critter Carousel - Temporarily Unavailable",rides/353367,"Any Height","Slow Rides, Spinning","Disney California Adventure Park, Pixar Pier",1
+353369,330339,"Mad Tea Party",rides/353369,"Any Height","Spinning, 1955 Original Ride, Interactive","Disneyland Park, Fantasyland",1
+353371,330339,"Main Street Cinema",rides/353371,"Any Height","Dark, 1955 Original Ride, Discovery, Indoor","Disneyland Park, Main Street, U.S.A.",1
+353375,330339,"Mark Twain Riverboat",rides/353375,"Any Height","Slow Rides, Water Rides, Loud, 1955 Original Ride","Disneyland Park, Frontierland",1
+353377,330339,"Matterhorn Bobsleds",rides/353377,"42in (107cm) or taller","Small Drops, Thrill Rides, Water Rides, Dark, Loud, Scary, FASTPASS, Rider Switch, Single Rider Line","Disneyland Park, Fantasyland",1
+353379,336894,"Pixar Pal-A-Round – Swinging - Temporarily Unavailable",rides/353379,"Any Height","Small Drops, What's New","Disney California Adventure Park, Pixar Pier",1
+353381,330339,"Mickey's House and Meet Mickey",rides/353381,"Any Height","Character Experience, Discovery, Indoor, Interactive","Disneyland Park, Mickey's Toontown",1
+353383,330339,"Minnie's House",rides/353383,"Any Height","Character Experience, Discovery, Indoor, Interactive","Disneyland Park, Mickey's Toontown",1
+353387,336894,"Monsters, Inc. Mike & Sulley to the Rescue! - Temporarily Unavailable",rides/353387,"Any Height","Slow Rides, Dark, Loud, FASTPASS, Indoor","Disney California Adventure Park, Hollywood Land",1
+353389,330339,"Mr. Toad's Wild Ride",rides/353389,"Any Height","Slow Rides, Dark, Loud, Scary, 1955 Original Ride, Indoor","Disneyland Park, Fantasyland",1
+353399,330339,"Peter Pan's Flight",rides/353399,"Any Height","Small Drops, Slow Rides, Dark, Loud, 1955 Original Ride, Indoor, Play Disney Parks","Disneyland Park, Fantasyland",1
+353401,330339,"Pinocchio's Daring Journey",rides/353401,"Any Height","Slow Rides, Dark, Loud, Scary, Indoor","Disneyland Park, Fantasyland",1
+353403,330339,"Pirate's Lair on Tom Sawyer Island",rides/353403,"Any Height","Discovery, Interactive","Disneyland Park, Frontierland",1
+353405,330339,"Pirates of the Caribbean",rides/353405,"Any Height","Small Drops, Slow Rides, Water Rides, Dark, Loud, Scary, Indoor","Disneyland Park, New Orleans Square",1
+353413,336894,"Redwood Creek Challenge Trail - Temporarily Unavailable",rides/353413,"Any Height","Discovery, Interactive","Disney California Adventure Park, Grizzly Peak",1
+353421,330339,"Roger Rabbit's Car Toon Spin",rides/353421,"Any Height","Slow Rides, Spinning, Dark, Loud, FASTPASS, Indoor, Interactive","Disneyland Park, Mickey's Toontown",1
+353425,330339,"Sailing Ship Columbia",rides/353425,"Any Height","Slow Rides, Water Rides, Loud","Disneyland Park, Frontierland",1
+353427,330339,"Sleeping Beauty Castle Walkthrough",rides/353427,"Any Height","Dark, Discovery, Indoor","Disneyland Park, Fantasyland",1
+353429,330339,"Snow White's Scary Adventures",rides/353429,"Any Height","Slow Rides, Dark, Loud, Scary, 1955 Original Ride, Indoor","Disneyland Park, Fantasyland",1
+353431,336894,"Soarin' Over California - Temporarily Unavailable",rides/353431,"40in (102cm) or taller","Small Drops, Slow Rides, Dark, Loud, FASTPASS, Indoor, Rider Switch","Disney California Adventure Park, Grizzly Peak",1
+353433,336894,"Sorcerer's Workshop - Temporarily Unavailable",rides/353433,"Any Height","Dark, Discovery, Indoor, Interactive","Disney California Adventure Park, Hollywood Land",1
+353435,330339,"Space Mountain",rides/353435,"40in (102cm) or taller","Small Drops, Thrill Rides, Dark, Loud, Scary, FASTPASS, Indoor, Rider Switch, Single Rider Line, Play Disney Parks","Disneyland Park, Tomorrowland",1
+353437,330339,"Splash Mountain",rides/353437,"40in (102cm) or taller","Thrill Rides, Water Rides, Dark, Loud, FASTPASS, Rider Switch, Single Rider Line","Disneyland Park, Critter Country",1
+353439,330339,"Star Tours – The Adventures Continue",rides/353439,"40in (102cm) or taller","Small Drops, Thrill Rides, Dark, Loud, FASTPASS, Indoor, Rider Switch, Single Rider Line","Disneyland Park, Tomorrowland",1
+353443,330339,"Storybook Land Canal Boats",rides/353443,"Any Height","Slow Rides, Water Rides, 1955 Original Ride","Disneyland Park, Fantasyland",1
+353445,330339,"Tarzan's Treehouse™",rides/353445,"Any Height",Discovery,"Disneyland Park, Adventureland",1
+353447,336894,"The Bakery Tour - Temporarily Unavailable",rides/353447,"Any Height","Discovery, Indoor","Disney California Adventure Park, Pacific Wharf",1
+353449,330339,"The Many Adventures of Winnie the Pooh",rides/353449,"Any Height","Slow Rides, Dark, Loud, Indoor","Disneyland Park, Critter Country",1
+353451,336894,"Guardians of the Galaxy – Mission: BREAKOUT! - Temporarily Unavailable",rides/353451,"40in (102cm) or taller","Big Drops, Thrill Rides, Dark, Loud, Scary, FASTPASS, Indoor, Rider Switch","Disney California Adventure Park, Hollywood Land",1
+353453,336894,"Toy Story Midway Mania! - Temporarily Unavailable",rides/353453,"Any Height","Dark, Loud, FASTPASS, Indoor, Interactive, Play Disney Parks","Disney California Adventure Park, Pixar Pier",1
+353457,336894,"Turtle Talk with Crush - Temporarily Unavailable",rides/353457,"Any Height","Dark, Character Experience, Discovery, Indoor, Interactive","Disney California Adventure Park, Hollywood Land",1
+353459,336894,"Walt Disney Imagineering Blue Sky Cellar - Temporarily Unavailable",rides/353459,"Any Height","Discovery, Indoor","Disney California Adventure Park, Pacific Wharf",1
+353461,330339,"The Disneyland Story presenting Great Moments with Mr. Lincoln",rides/353461,"Any Height","Dark, Discovery, Indoor","Disneyland Park, Main Street, U.S.A.",1
+367492,330339,""it's a small world"",rides/367492,"Any Height","Slow Rides, Water Rides, Loud, FASTPASS, Indoor","Disneyland Park, Fantasyland",1
+367495,330339,"Alice in Wonderland",rides/367495,"Any Height","Slow Rides, Dark, Loud","Disneyland Park, Fantasyland",1
+393385,330339,"Main Street Vehicles",rides/393385,"Any Height","Slow Rides, 1955 Original Ride, Getting Around","Disneyland Park, Main Street, U.S.A.",1
+15510732,336894,"Silly Symphony Swings - Temporarily Unavailable",rides/15510732,"40in (102cm) or taller","Spinning, Rider Switch","Disney California Adventure Park, Paradise Gardens Park",1
+15575069,336894,"The Little Mermaid ~ Ariel's Undersea Adventure - Temporarily Unavailable",rides/15575069,"Any Height","Slow Rides, Dark, Loud, Indoor","Disney California Adventure Park, Paradise Gardens Park",1
+15822029,336894,"Goofy's Sky School - Temporarily Unavailable",rides/15822029,"42in (107cm) or taller","Small Drops, Thrill Rides, Loud, FASTPASS, Rider Switch, Single Rider Line","Disney California Adventure Park, Paradise Gardens Park",1
+16514416,336894,"Radiator Springs Racers - Temporarily Unavailable",rides/16514416,"40in (102cm) or taller","Small Drops, Thrill Rides, Dark, Loud, FASTPASS, Rider Switch, Single Rider Line","Disney California Adventure Park, Cars Land",1
+16514431,336894,"Mater's Junkyard Jamboree - Temporarily Unavailable",rides/16514431,"32in (81cm) or taller","Spinning, Rider Switch","Disney California Adventure Park, Cars Land",1
+16581435,336894,"Red Car Trolley - Temporarily Unavailable",rides/16581435,"Any Height","Slow Rides, Loud, Getting Around","Disney California Adventure Park, Multiple Locations",1
+17734741,330339,"The Disney Gallery",rides/17734741,"Any Height","Discovery, Indoor","Disneyland Park, Main Street, U.S.A.",1
+18237232,330339,""it's a small world" Holiday",rides/18237232,"Any Height","Slow Rides, Water Rides, Loud, FASTPASS, Indoor","Disneyland Park, Fantasyland",1
+18237343,330339,"Star Wars Launch Bay",rides/18237343,"Any Height","Dark, Loud, Scary, Character Experiences","Disneyland Park, Tomorrowland",1
+18237368,330339,"Space Mountain",rides/18237368,"40in (102cm) or taller","Small Drops, Thrill Rides, Dark, Loud, Scary, FASTPASS, Indoor, Rider Switch","Disneyland Park, Tomorrowland",1
+18243993,330339,"Star Wars: Path of the Jedi",rides/18243993,"Any Height",Indoor,"Disneyland Park, Tomorrowland",1
+18249927,330339,"Haunted Mansion Holiday",rides/18249927,"Any Height","Slow Rides, Dark, Loud, Scary, FASTPASS, Indoor","Disneyland Park, New Orleans Square",1
+18343088,336894,"Luigi's Rollickin' Roadsters - Temporarily Unavailable",rides/18343088,"32in (81cm) or taller","Thrill Rides, Spinning, Loud, Rider Switch","Disney California Adventure Park, Cars Land",1
+18452199,330339,"Main Street Pumpkin Festival",rides/18452199,"Any Height",,"Disneyland Park, Main Street, U.S.A.",1
+18752875,336894,"Mater's Junkyard Jamboree",rides/18752875,"32in (81cm) or taller","Spinning, Rider Switch","Disney California Adventure Park, Cars Land",1
+18752877,336894,"Luigi's Rollickin' Roadsters",rides/18752877,"Any Height","Thrill Rides, Spinning, Loud, Rider Switch","Disney California Adventure Park, Cars Land",1
+18774860,336894,"Guardians of the Galaxy – Monsters After Dark",rides/18774860,"40in (102cm) or taller","Big Drops, Thrill Rides, Dark, Loud, Scary, FASTPASS","Disney California Adventure Park, Hollywood Land",1
+18848246,336894,"Luigi's Joy to the Whirl - Temporarily Unavailable",rides/18848246,"32in (81cm) or taller","Thrill Rides, Spinning, Loud, Rider Switch","Disney California Adventure Park, Cars Land",1
+18848247,336894,"Mater's Jingle Jamboree - Temporarily Unavailable",rides/18848247,"32in (81cm) or taller","Thrill Rides, Rider Switch","Disney California Adventure Park, Cars Land",1
+19009994,336894,"Pixar Pal-A-Round – Non-Swinging - Temporarily Unavailable",rides/19009994,"Any Height","Slow Rides, What's New","Disney California Adventure Park, Pixar Pier",1
+19087113,330339,"Star Wars: Datapad on Play Disney Parks Mobile App – Now Available",rides/19087113,"Any Height","Discovery, Play Disney Parks","Disneyland Park, Star Wars: Galaxy's Edge",1
+19094413,330339,"Fortune Tellers",rides/19094413,"Any Height","Discovery, Interactive, Play Disney Parks","Disneyland Park, Multiple Locations",1
+19193459,330339,"Millennium Falcon: Smugglers Run",rides/19193459,"38in (95cm) or taller","Small Drops, Thrill Rides, Dark, Loud, Rider Switch, Single Rider Line, What’s New, Play Disney Parks","Disneyland Park, Star Wars: Galaxy's Edge",1
+19193461,330339,"Star Wars: Rise of the Resistance",rides/19193461,"40in (102cm) or taller","Small Drops, Thrill Rides, Dark, Loud, Scary, Rider Switch, What’s New, Play Disney Parks","Disneyland Park, Star Wars: Galaxy's Edge",1
+19262770,330339,"Disney's "Dumbo" Sneak Peek",rides/19262770,"Any Height",,"Disneyland Park, Main Street, U.S.A.",1
+19285637,336894,"Inside Out Emotional Whirlwind - Temporarily Unavailable",rides/19285637,"Any Height",Spinning,"Disney California Adventure Park, Pixar Pier",1
+19299875,336894,"Mickey's PhilharMagic - Temporarily Unavailable",rides/19299875,"Any Height",,"Disney California Adventure Park, Hollywood Land",1
+19300541,330339,"Disney's "Aladdin" Sneak Peek",rides/19300541,"Any Height",,"Disneyland Park, Main Street, U.S.A.",1
+19324604,336894,"Soarin' Around the World - Temporarily Unavailable",rides/19324604,"40in (102cm) or taller","Small Drops, Dark, Loud, FASTPASS, Indoor, Single Rider Line","Disney California Adventure Park, Grizzly Peak",1
+19327730,330339,"Disney and Pixar's "Toy Story 4" Sneak Peek",rides/19327730,"Any Height","Indoor, What’s New","Disneyland Park, Tomorrowland",1
+19354456,336894,"Treat Trails at Oogie Boogie Bash",rides/19354456,,,"Disney California Adventure Park, Multiple Locations",1
+19354459,336894,"Villains Grove at Oogie Boogie Bash",rides/19354459,,,"Disney California Adventure Park, Grizzly Peak",1
+19403448,336894,"Disney's "Maleficent: Mistress of Evil" Sneak Peek",rides/19403448,"Any Height","Indoor, What’s New","Disney California Adventure Park, Hollywood Land",1
+19437831,330339,"Disney+ "High School Musical: The Musical: The Series" Sneak Peek",rides/19437831,,,"Disneyland Park, Tomorrowland",1
+19509737,330339,"Disney and Pixar's "Onward" Sneak Peek",rides/19509737,,,"Disneyland Park, Tomorrowland",1
+19531124,336894,"WEB SLINGERS: A Spider-Man Adventure – Coming Soon",rides/19531124,"Any Height","Spinning, Dark, Loud, Indoor, Single Rider Line, What’s New","Disney California Adventure Park, Avengers Campus",1
